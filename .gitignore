@@ -1,0 +1,13 @@
+node_modules/
+data/
+logs/
+.env
+*.log
+.DS_Store
+scratch/
+audit_results.json
+
+
+scratch/
+audit_results.json
+package-lock.json
